@@ -1,6 +1,6 @@
 # General Lab Start Up
 
-Below is a list of practical suggestions for getting started and staying organized. See also [this document](https://docs.google.com/document/d/1Eed2iZI8-mgFzhQ806oxduAWNwLHFOVFgESBXIp2mjE/edit?usp=sharing) for recommended readings and resources.
+Below is a list of practical suggestions for getting started and staying organized. See also [[Suggested Readings]] and [[Researchers to Know]].
 
 ## Set up your profiles
 
@@ -14,7 +14,7 @@ Below is a list of practical suggestions for getting started and staying organiz
 
    ![Example of an article-notes library in OneNote](images/onenote-notes-example.png)
 
-5. **Set up Google Scholar alerts** for well-known researchers in the field and use email rules to direct them to a separate folder.
+5. **Set up Google Scholar alerts** for well-known researchers in the field (see [[Researchers to Know]] for a starting list) and use email rules to direct them to a separate folder.
    - Importantly, actually skim through them quickly when you receive a bunch of alerts. At the start of a PhD it can be hard to know what to read and how to find new papers. Regularly receiving Google Scholar alerts helped me stay on top of the literature.
    - These days I recommend selecting the **"new related research"** alert option instead of citations.
 

@@ -10,3 +10,5 @@
   - [fMRI analysis](Learning-Python#python-for-fmri-analysis)
   - [Deep learning](Learning-Python#python-for-deep-learning)
   - [Experiments](Learning-Python#python-for-experiments)
+- [[Suggested Readings]]
+- [[Researchers to Know]]
