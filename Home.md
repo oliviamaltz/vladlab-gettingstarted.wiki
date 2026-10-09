@@ -6,10 +6,10 @@ Advice for getting started in the lab. how to stay organized, set up your comput
 
 | Page | What's in it |
 |---|---|
-| [[General Lab Start Up]] | Profiles to create, note-taking, literature alerts, reference managers, and other habits worth building early |
+| [[General Advice]] | Profiles to create, note-taking, literature alerts, reference managers, and other habits worth building early |
 | [[Coding Setup]] | Installing WSL (Windows), Anaconda, VSCode, and setting up a GitHub account|
 | [[Learning Python]] | Tutorials for Python basics, data science, fMRI analysis, deep learning, and building experiments |
 | [[Suggested Readings]] | Papers from the lab plus key readings in philosophy, neuroscience, modeling, vision, development, and fMRI methods |
-| [[Researchers to Know]] | People whose work is worth following |
+| [[Researchers to Know]] | Notable researchers |
 
 See also the [lab tutorials on GitHub](https://github.com/vayzenb/vlad-lab/tree/main/tutorials).
