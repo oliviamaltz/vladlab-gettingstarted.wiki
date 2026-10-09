@@ -2,7 +2,9 @@
 
 A starting reading list for the lab, from our own work to the classic papers in vision, development, modeling, and fMRI. See also [[Researchers to Know]].
 
-**Contents:** [From the lab](#from-the-lab) · [Philosophy](#a-little-bit-of-philosophy) · [Neuroscience](#neuroscience) · [Modeling](#modeling) · [Vision](#vision) · [Development](#development) · [fMRI methods](#fmri-methods) · [DHCP methods papers](#dhcp-methods-papers) · [Dorsal stream](#dorsal-stream)
+**Contents:** [From the lab](#from-the-lab) · [Philosophy](#a-little-bit-of-philosophy) · [Neuroscience](#neuroscience) · [Modeling](#modeling) · [Vision](#vision) · [Development](#development) · [fMRI methods](#fmri-methods) · [DHCP methods papers](#dhcp-methods-papers) · [Dorsal stream](#dorsal-stream) · [Perception and cognition](#perception-and-cognition) · [Network neuroscience](#network-neuroscience)
+
+For datasets, tools, and other links, see [[Useful Resources]].
 
 ---
 
@@ -35,6 +37,7 @@ A starting reading list for the lab, from our own work to the classic papers in 
 
 ## A little bit of philosophy
 
+- Bisson, T. (1991). They're made out of meat. A one-page short story to start with. [Read it here](https://www.mit.edu/people/dpolicar/writing/prose/text/thinkingMeat.html)
 - Marr, D. (1982). The philosophy and the approach. *Visual perception: Essential readings*, 104–123. [PDF](https://snastase.github.io/files/Marr_1982.pdf)
 - Friedman, M. (2012). Kant on geometry and spatial intuition. *Synthese, 186*, 231–255.
 - Jonas, H. (1954). The nobility of sight. *Philosophy and Phenomenological Research, 14*(4), 507–519.
@@ -66,6 +69,7 @@ A starting reading list for the lab, from our own work to the classic papers in 
 - Kriegeskorte, N. (2015). Deep neural networks: A new framework for modeling biological vision and brain information processing. *Annual Review of Vision Science, 1*(1), 417–446.
 - Stoianov, I., & Zorzi, M. (2012). Emergence of a 'visual number sense' in hierarchical generative models. *Nature Neuroscience, 15*(2), 194–196.
 - Yermolayeva, Y., & Rakison, D. H. (2014). Connectionist modeling of developmental changes in infancy: Approaches, challenges, and contributions. *Psychological Bulletin, 140*(1), 224.
+- Irie, K., & Lake, B. M. (2024). Overcoming classic challenges for artificial neural networks by providing incentives and practice. *arXiv*, 2410.10596. [arXiv](https://arxiv.org/abs/2410.10596)
 
 ---
 
@@ -109,6 +113,7 @@ A starting reading list for the lab, from our own work to the classic papers in 
 - Nili, H., Wingfield, C., Walther, A., Su, L., Marslen-Wilson, W., & Kriegeskorte, N. (2014). A toolbox for representational similarity analysis. *PLoS Computational Biology, 10*(4), e1003553.
 - Anzellotti, S., Caramazza, A., & Saxe, R. (2017). Multivariate pattern dependence. *PLoS Computational Biology, 13*(11), e1005799.
 - Rubinov, M. (2023). Circular and unified analysis in network neuroscience. *eLife, 12*, e79559.
+- Bennett, C. M., Baird, A. A., Miller, M. B., & Wolford, G. L. (2009). Neural correlates of interspecies perspective taking in the post-mortem Atlantic salmon: An argument for multiple comparisons correction. Poster, Organization for Human Brain Mapping. A classic warning about multiple comparisons. [PDF](http://prefrontal.org/files/posters/Bennett-Salmon-2009.pdf)
 
 ---
 
@@ -117,9 +122,24 @@ A starting reading list for the lab, from our own work to the classic papers in 
 - Behm, L., Yates, T. S., Trach, J. E., Choi, D., Du, H., Osumah, C., ... & Turk-Browne, N. B. (2025). Data retention in awake infant fMRI: Lessons from more than 750 scanning sessions. *bioRxiv*, 2025-02. [PDF](https://www.biorxiv.org/content/biorxiv/early/2025/02/25/2025.02.20.636736.full.pdf)
 - Jones, D. K., & Cercignani, M. (2010). Twenty-five pitfalls in the analysis of diffusion MRI data. *NMR in Biomedicine, 23*(7), 803–820.
 - Korom, M., Camacho, M. C., Filippi, C. A., Licandro, R., Moore, L. A., Dufford, A., ... & Scheinost, D. (2022). Dear reviewers: Responses to common reviewer critiques about infant neuroimaging studies. *Developmental Cognitive Neuroscience, 53*, 101055.
+- Turk-Browne, N. B., & Aslin, R. N. (2024). Infant neuroscience: How to measure brain activity in the youngest minds. *Trends in Neurosciences, 47*(5), 338–354. [Article](https://www.cell.com/trends/neurosciences/fulltext/S0166-2236(24)00019-5)
+- Wang, L., Wu, Z., Chen, L., Sun, Y., Lin, W., & Li, G. (2023). iBEAT V2.0: A multisite-applicable, deep learning-based pipeline for infant cerebral cortical surface reconstruction. *Nature Protocols, 18*(5), 1488–1509.
 
 ---
 
 ## Dorsal stream
 
 - Summerfield, C., Luyckx, F., & Sheahan, H. (2020). Structure learning and the posterior parietal cortex. *Progress in Neurobiology, 184*, 101717.
+
+---
+
+## Perception and cognition
+
+- Firestone, C., & Scholl, B. J. (2016). Cognition does not affect perception: Evaluating the evidence for "top-down" effects. *Behavioral and Brain Sciences, 39*, e229.
+
+---
+
+## Network neuroscience
+
+- Hermundstad, A. M., Bassett, D. S., Brown, K. S., Aminoff, E. M., Clewett, D., Freeman, S., ... & Carlson, J. M. (2013). Structural foundations of resting-state and task-based functional connectivity in the human brain. *Proceedings of the National Academy of Sciences, 110*(15), 6169–6174.
+- Centeno, E. G. Z., Moreni, G., Vriend, C., Douw, L., & Santos, F. A. N. (2022). A hands-on tutorial on network and topological neuroscience. *Brain Structure and Function, 227*(3), 741–762. [Article](https://link.springer.com/article/10.1007/s00429-021-02435-0) · [Code tutorial](https://github.com/multinetlab-amsterdam/network_TDA_tutorial)
