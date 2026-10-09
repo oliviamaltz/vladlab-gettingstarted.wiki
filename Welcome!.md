@@ -11,5 +11,6 @@ Advice for getting started in the lab. how to stay organized, set up your comput
 | [[Learning Python]] | Tutorials for Python basics, data science, fMRI analysis, deep learning, and building experiments |
 | [[Suggested Readings]] | Papers from the lab plus key readings in philosophy, neuroscience, modeling, vision, development, and fMRI methods |
 | [[Researchers to Know]] | Notable researchers |
+| [Useful Resources](Useful-Resources) | Datasets, figure tools, talks, and career links |
 
 See also the [lab tutorials on GitHub](https://github.com/vayzenb/vlad-lab/tree/main/tutorials).
