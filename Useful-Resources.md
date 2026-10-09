@@ -23,4 +23,4 @@ Datasets, tools, and other links that come in handy. For papers, see [[Suggested
 ## Career
 
 - **PsychResearchList:** job board for research assistant, lab manager, and other research positions. [psychresearchlist.com](https://www.psychresearchlist.com/)
-- **Letters of recommendation:** a guide to asking for strong letters from Northwestern's Feinberg School of Medicine. [Guide](https://www.feinberg.northwestern.edu/md-education/learning-environment/letters-of-recommendation.html)
+
