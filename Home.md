@@ -6,7 +6,7 @@ Advice for getting started in the lab. how to stay organized, set up your comput
 
 | Page | What's in it |
 |---|---|
-| [[General Start Up]] | Profiles to create, note-taking, literature alerts, reference managers, and other habits worth building early |
+| [[General Lab Start Up]] | Profiles to create, note-taking, literature alerts, reference managers, and other habits worth building early |
 | [[Coding Setup]] | Installing WSL (Windows), Anaconda, VSCode, and setting up a GitHub account|
 | [[Learning Python]] | Tutorials for Python basics, data science, fMRI analysis, deep learning, and building experiments |
 
